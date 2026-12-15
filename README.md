@@ -1,14 +1,13 @@
-# Alexey Schubann
+# Aleksei Shuban
 
-Python Backend, Automation & AI Systems Developer (Moscow).  
-Focused on local-first MCP/LLM agent runtimes, async FastAPI backends, resilient web/data pipelines, and Linux tooling.
+I build Python backends and data pipelines in Moscow. I also write chamber music, which led me to build tools for working with scores and MIDI on Linux.
 
 ### Selected Work
 
-- **[kerno-agent](https://github.com/shibanalex/kerno-agent)** — Local-first Linux AI agent daemon (`Python 3.11+`, `asyncio`, `MCP`, multi-LLM routing, `bubblewrap` isolation, SHA-256 idempotent execution, SQLite WAL + Cyrillic FTS5 memory, 115+ unit tests).
+- **[Ubermensch](https://github.com/shibanalex/Ubermensch)** — A local Linux assistant that indexes notes and messages with SQLite FTS5 and connects to Obsidian and MCP tools.
 - **[deribit-price-tracker](https://github.com/shibanalex/deribit-price-tracker)** — Async `aiohttp` Deribit index price collector (`btc_usd`, `eth_usd`) + `FastAPI`, `PostgreSQL` (`SQLAlchemy 2.0`, `Alembic`), `Celery` + `Redis`, Docker Compose, 14 `pytest` tests, zero global state.
 - **[wb-analytics-automation](https://github.com/shibanalex/wb-analytics-automation)** — Marketplace ETL pipeline (`orders` / `sales` / `stocks`): anomaly detection & cleaning, SQLite SQL reporting, idempotent CSV / Google Sheets export, Telegram stock-risk alerts, Docker + `systemd` timer.
-- **[prooflinedev/sdk-python PR #135](https://github.com/prooflinedev/sdk-python/pull/135)** — Open-source contribution implementing `upload_coverage_files` across sync/async Python SDK clients with validation and `pytest` coverage.
+- **[Proofline Python SDK, PR #135](https://github.com/prooflinedev/sdk-python/pull/135)** — Proposed `upload_coverage_files` for sync and async clients, with tests for file validation and the request size limit.
 - **[Allegro_Composers](https://github.com/shibanalex/Allegro_Composers)** — Symbolic music workflows (MusicXML parsing, bowed-string playability solving, MIDI CC1/CC11 expressive humanization).
 
 ### Stack
