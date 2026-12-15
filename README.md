@@ -1,23 +1,19 @@
 # Aleksei Shuban
 
-I build Python backends and data pipelines in Moscow. I also write chamber music, which led me to build tools for working with scores and MIDI on Linux.
+I build Python backends and write chamber music. I’m based in Moscow and looking for a 2027 engineering internship in Europe. I’m open to relocating.
 
-### Selected Work
+## Three problems I’ve worked on
 
-- **[Ubermensch](https://github.com/shibanalex/Ubermensch)** — A local Linux assistant that indexes notes and messages with SQLite FTS5 and connects to Obsidian and MCP tools.
-- **[deribit-price-tracker](https://github.com/shibanalex/deribit-price-tracker)** — Async `aiohttp` Deribit index price collector (`btc_usd`, `eth_usd`) + `FastAPI`, `PostgreSQL` (`SQLAlchemy 2.0`, `Alembic`), `Celery` + `Redis`, Docker Compose, 14 `pytest` tests, zero global state.
-- **[wb-analytics-automation](https://github.com/shibanalex/wb-analytics-automation)** — Marketplace ETL pipeline (`orders` / `sales` / `stocks`): anomaly detection & cleaning, SQLite SQL reporting, idempotent CSV / Google Sheets export, Telegram stock-risk alerts, Docker + `systemd` timer.
-- **[Proofline Python SDK, PR #135](https://github.com/prooflinedev/sdk-python/pull/135)** — Proposed `upload_coverage_files` for sync and async clients, with tests for file validation and the request size limit.
-- **[Allegro_Composers](https://github.com/shibanalex/Allegro_Composers)** — Symbolic music workflows (MusicXML parsing, bowed-string playability solving, MIDI CC1/CC11 expressive humanization).
+| Project | Engineering question | Example |
+| --- | --- | --- |
+| [Ubermensch](https://github.com/shibanalex/Ubermensch) · Python, SQLite, MCP | If an assistant loses its connection after dispatching a tool call, how can it avoid sending the same request twice? | [Simulated failures and cancellation](https://github.com/shibanalex/Ubermensch/blob/main/tests/test_tool_runtime.py#L144-L245) |
+| [Allegro](https://github.com/shibanalex/Allegro_Composers) · MusicXML, FastAPI, Nuxt | When should a score viewer turn the page if the first bar is short and the tempo changes mid-bar? | [A three-bar score and five tests](https://github.com/shibanalex/Allegro_Composers/blob/main/backend/tests/test_page_turns.py) |
+| [Marketplace analytics](https://github.com/shibanalex/wb-analytics-automation) · Python, SQL | Does importing the same orders, sales and returns twice change the weekly report? | [Repeat import and stock risk checks](https://github.com/shibanalex/wb-analytics-automation/blob/main/tests/test_pipeline.py#L188-L219) |
 
-### Stack
+## More work
 
-- **Backend & Async:** Python 3.11–3.13, `asyncio`, `aiohttp`, `FastAPI`, `Pydantic v2`, `SQLAlchemy 2.0`, `Alembic`, `Celery`, `pytest`
-- **Data & Automation:** `PostgreSQL`, `SQLite (WAL / FTS5)`, `Redis`, `Playwright`, `curl_cffi`, ETL pipelines, Telegram Bots, Google Sheets API
-- **Systems & AI:** Linux (Arch, `systemd`, `bubblewrap`), Docker, Git, MCP, Claude / Gemini / OpenAI APIs, RAG
+- [Proofline Python SDK · PR #135](https://github.com/prooflinedev/sdk-python/pull/135) — I proposed uploading coverage reports from disk in both clients and tested the request size limit.
+- [Deribit price tracker](https://github.com/shibanalex/deribit-price-tracker) — A Celery worker collects BTC and ETH index prices. A FastAPI service exposes the PostgreSQL history.
+- [Allegro, the game](https://github.com/shibanalex/Allegro-The-Game) — A playable room for a story about a composer, built in Godot with [Python tools for the artwork](https://github.com/shibanalex/Allegro-The-Game/tree/main/tools).
 
-### Contact
-
-- Email: `schuban.work@gmail.com`
-- Telegram: [@SchubanWork](https://t.me/SchubanWork)
-- Schedule: [cal.com/alex-schubann](https://cal.com/alex-schubann)
+[Email](mailto:schuban.work@gmail.com) · [Telegram](https://t.me/SchubanWork) · [Schedule a call](https://cal.com/alex-schubann)
